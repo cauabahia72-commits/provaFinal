@@ -1,5 +1,5 @@
 const SUPABASE_URL = "https://vlpbkccicmhqvkvncdyo.supabase.co";
-const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZscGJrY2NpY21ocXZrdm5jZHlvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ5NzUzNzYsImV4cCI6MjA5MDU1MTM3Nn0._4_Y7w8O7SNdjAYxG17Jl934NjvQ2EYYmlzc3iVoXXw";
+const SUPABASE_KEY = "sb_publishable_pBjpuYXRdg-pu1j196yJDA_nmFQb0Ew";
 
 const form = document.getElementById("form");
 
